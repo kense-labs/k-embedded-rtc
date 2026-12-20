@@ -1,6 +1,6 @@
 # k-embedded-rtc
 
-K1147 · 实时时钟驱动接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1147 · 实时时钟驱动接口 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 实时时钟（RTC）驱动读取器，校验晶振运行态与 BCD/十进制时分秒合法范围，换算当日秒数。
 
@@ -11,7 +11,7 @@ K1147 · 实时时钟驱动接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE)
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import embedded_rtc;`：
 
 ```sh
-k add kense-labs/k-embedded-rtc --version "^0.1.0"
+k add kense-labs/k-embedded-rtc --version "^0.1.1"
 k lock
 k audit
 ```
