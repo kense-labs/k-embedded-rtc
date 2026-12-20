@@ -1,0 +1,8 @@
+{
+  "scope": "实时时钟（RTC）驱动读取器，校验晶振运行态与 BCD/十进制时分秒合法范围，换算当日秒数。",
+  "domain": "晶振状态、时/分/秒边界值共 36 组 RTC 时间读数校验。",
+  "mutant": [
+    "    if !rtc.osc_running || rtc.battery_lost {",
+    "    if !rtc.osc_running {"
+  ]
+}
