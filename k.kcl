@@ -1,6 +1,6 @@
 package {
     name = "embedded_rtc"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1147 K 实时时钟驱动接口 (系统互操作 / 嵌入式系统)"
