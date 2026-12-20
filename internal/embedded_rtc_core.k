@@ -1,4 +1,4 @@
-namespace core;
+namespace embedded_rtc_core;
 
 import std;
 
