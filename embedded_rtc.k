@@ -14,13 +14,13 @@ struct RtcTime {
     sec_of_day: i64  = 0,
 }
 
-fn rtc_diagnostic(rc: i64) -> const u8[:] {
+inline fn rtc_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "RTC oscillator stopped or backup battery lost"; }
     return "RTC hour/minute/second register out of range";
 }
 
-fn read_time(rtc: const RtcDevice&, hour: i64, min: i64, sec: i64) -> RtcTime {
+inline fn read_time(rtc: const RtcDevice&, hour: i64, min: i64, sec: i64) -> RtcTime {
     if !rtc.osc_running || rtc.battery_lost {
         return RtcTime { ok: false, rc: 1, sec_of_day: 0 };
     }
